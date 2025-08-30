@@ -21,6 +21,8 @@
         <th>Название</th>
         <th>Описание</th>
         <th>Цена</th>
+        <th>&#9998</th>
+        <th>&#10006</th>
     </tr>
     <?php 
     foreach($goods as $item){
@@ -30,6 +32,8 @@
             <td><?= $item[1] ?></td>
             <td><?= $item[2] ?></td>
             <td><?= $item[3] ?></td>
+            <td><a href="update.php?id=<?= $item[0] ?>">Обновить</a></td>
+            <td><a href="vendor/delete.php?id=<?= $item[0] ?>">Удалить</a></td>
         </tr>
     <?php
     }
@@ -42,7 +46,7 @@
         <p>Описание</p>
         <textarea name="description"></textarea>
         <p>Цена</p>
-        <input type="nymber" name="price">
+        <input type="number" name="price">
         <button type="submit">Добавить</button>
     </form>
 </body>
